@@ -1,0 +1,453 @@
+@media screen and (max-width: 1180px) {
+    .banner {
+        width: 100%;
+        height: 90%;
+    }
+
+    .heading h1 {
+        font-family: var(--poppins);
+        font-weight: 600;
+        font-size: 59px;
+        line-height: 105%;
+        margin-top: 30px;
+    }
+
+    .arrows {
+        position: absolute;
+        right: 140px;
+        top: 10px;
+    }
+
+    .painting {
+        width: 95px;
+        height: 95px;
+    }
+}
+
+@media screen and (max-width: 965px) {
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-top: 20px;
+        height: auto;
+        align-content: start;
+    }
+
+    .progress {
+        height: auto;
+    }
+
+    .progress img {
+        width: 130px;
+        height: 130px;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .middle,
+    .right {
+        display: none;
+    }
+
+    .mobile {
+        display: flex !important;
+        color: #ffffff !important;
+    }
+
+    /* Hero section responsive */
+    .hero {
+        max-width: 1100px;
+        width: 90%;
+        height: 400px;
+        margin: 40px auto;
+        display: flex;
+    }
+
+    .heading {
+        position: relative;
+        margin-top: 20px;
+        max-width: 400px;
+    }
+
+    .heading h1 {
+        font-size: 59px;
+        line-height: 105%;
+        margin-top: 30px;
+    }
+
+    .painting {
+        width: 90px;
+        height: 90px;
+    }
+
+    .para p {
+        font-size: 13px;
+    }
+
+    .buttons {
+        width: 200px;
+        font-size: 19px;
+    }
+
+    .banner {
+        width: 60%;
+        display: flex;
+        align-items: center;
+    }
+
+    .banner img {
+        width: 100%;
+        height: 80%;
+        margin: 0 auto;
+    }
+
+    .arrows {
+        position: absolute;
+        right: 150px;
+        top: 10px;
+        width: 60px;
+    }
+}
+
+@media screen and (max-width: 830px) {
+    .hero {
+        max-width: 800px;
+    }
+
+    .heading {
+        width: 40%;
+        max-width: 300px;
+    }
+
+    .heading h1 {
+        font-size: 40px;
+    }
+
+    .painting {
+        width: 80px;
+        height: 80px;
+    }
+
+    .para {
+        width: 200px;
+    }
+
+    .para p {
+        font-size: 12px;
+    }
+
+    .buttons {
+        width: 140px;
+        font-size: 13px;
+    }
+
+    .banner img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .arrows {
+        top: 10px;
+        right: 110px;
+    }
+}
+
+@media screen and (max-width: 816px) {
+    .banner img {
+        width: 100%;
+        height: 80%;
+    }
+
+    .heading {
+        width: 600px;
+    }
+
+    .banner {
+        width: 500px;
+    }
+
+    .progress img {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+/* Merged 768px & 680px About Me rules into one clean block */
+@media screen and (max-width: 768px) {
+    .about {
+        height: auto;
+        min-height: 1050px;
+        padding: 60px 16px 140px;
+        background-size: 100% 100%;
+    }
+
+    .about h1 {
+        font-size: 32px;
+        margin-bottom: 40px;
+    }
+
+    .aboutcontainer {
+        flex-direction: column;
+        align-items: center;
+        background: transparent;
+        box-shadow: none;
+        gap: 20px;
+    }
+
+    .sidecard {
+        width: 100%;
+        max-width: 270px;
+        background: #ffffff;
+        border-radius: 24px;
+        padding: 30px 20px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .sidecard img {
+        width: 150px;
+        height: auto;
+    }
+
+    .centercard {
+        width: 100%;
+        max-width: 270px;
+        height: 265px;
+        margin: 0;
+        order: -1;
+    }
+
+    .charming-lines {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 728px) {
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+        margin-top: 20px;
+    }
+
+    .progress img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .cardyy {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+  
+    .cardyy {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;           
+        padding: 20px 16px;
+        width: 100%;
+    }
+
+    .portfoliocard {
+        width: 92%;
+        max-width: 330px;
+        margin-top: 65px;    
+        padding: 0 18px 24px;
+    }
+
+    .project {
+        left: 0;             
+        top: -50px;
+        margin-bottom: -35px;
+        height: 175px;
+    }
+
+    .projectinfo h3 {
+        font-size: 18px;
+    }
+
+    .projectinfo p {
+        font-size: 12px;
+    }
+
+}
+
+@media screen and (max-width: 647px) {
+    .cards {
+        grid-template-columns: repeat(3, 150px);
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .progress img {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .name {
+        font-size: 14px;
+    }
+
+    .profile {
+        width: 30px;
+        height: 30px;
+        overflow: hidden;
+        border-radius: 50%;
+        background: var(--gradient);
+    }
+
+    .profile img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+    }
+
+    /* Hero section */
+    .banner img {
+        width: 100%;
+        height: 60%;
+    }
+
+    .para {
+        margin-top: 2px;
+        font-size: 9px;
+    }
+
+    .heading {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .heading h1 {
+        font-size: 32px;
+    }
+
+    .painting {
+        width: 60px;
+        height: 60px;
+        margin-left: 20px;
+    }
+
+    .arrows {
+        width: 50px;
+    }
+
+    /* Skills cards matched to column width */
+    .cards {
+        grid-template-columns: repeat(3, 120px);
+        justify-content: center;
+    }
+
+    .progress img {
+        width: 110px;
+        height: 110px;
+    }
+
+    /* Footer responsive */
+    .portfoliofooter {
+        padding: 38px 16px 36px;
+    }
+
+    .footerdots,
+    .footerdot {
+        width: 42px;
+    }
+
+    .sociallinks {
+        gap: 20px;
+    }
+
+    .sociallinks a img {
+        width: 24px;
+        height: 24px;
+        object-fit: contain;
+    }
+
+    .copyrighttext {
+        font-size: 12px;
+    }
+}
+
+
+@media screen and (max-width: 566px) {
+    .hero {
+        height: auto;
+    }
+
+    .banner {
+        display: none;
+    }
+
+    .heading {
+        width: 100%;
+        max-width: 340px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .heading h1 {
+        font-size: 38px;
+        text-align: center;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .heading h1 img {
+        width: 45px;
+        height: 45px;
+        right: 0;
+    }
+
+    .arrows {
+        right: 40px;
+        width: 45px;
+    }
+
+    .painting {
+        margin-left: 10px;
+    }
+
+    .para {
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .buttons {
+        margin: 20px auto;
+    }
+
+    .cards {
+        grid-template-columns: repeat(3, 100px);
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .progress img {
+        width: 90px;
+        height: 90px;
+    }
+}
+
+@media screen and (max-width: 506px) {
+    .cards {
+        grid-template-columns: repeat(2, 110px);
+        column-gap: 36px;
+        row-gap: 20px;
+        margin: 20px auto;
+        justify-content: center;
+        justify-items: center;
+    }
+
+    .arrows {
+        display: none;
+    }
+}
